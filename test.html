@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    </head>
+    <body>
+        <div>
+            ...some non-Vue content
+        </div>
+        <div id="vue-container"></div>
+        <script type="module">
+            //import Vue from CDN
+            //import {createApp} from 'https://esm.sh/vue'
+            const { createApp, ref } = Vue
+            //import my vue application, let's say its name is MyLib
+            import {App} from '/dist/my-lib.js'
+            //classic create-and-mount
+            createApp(App).mount('#vue-container');
+        </script>
+    </body>
+</html>
